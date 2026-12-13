@@ -1366,7 +1366,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 ### 📋 Directories & Communities
 
 - [AITrustList](https://aitrustlist.com/)  
-   AI software directory and marketplace listings ranked by verified monthly web traffic and growth, with named-editor pros and cons and a last-verified date on every listing.
+   AI software directory and marketplace listings ranked by estimated monthly visits and traffic growth, with named-editor pros and cons and a last-verified date on every listing.
 
 - [THERE'S AN AI FOR THAT](https://theresanaiforthat.com/)  
    There is an ai for that list.
